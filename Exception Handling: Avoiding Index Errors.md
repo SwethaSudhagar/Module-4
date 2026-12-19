@@ -11,8 +11,20 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+## list1 = [10, 20, 30, 40, 50]
+
+## try:
+##    print(list1[5])
+## except IndexError:
+##    print("You're out of list range")
 
 ## Output
 
+
+
+<img width="987" height="186" alt="image" src="https://github.com/user-attachments/assets/81d917a0-3945-4c40-9c1f-91c3176bd945" />
+
+
 ## Result
+
+Thus, the Python program to handle the IndexError exception using the try-except block was successfully executed.
